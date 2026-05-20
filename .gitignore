@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.conda/
+.venv/
+venv/
+env/
+
+# Local secrets/config
+.env
+.env.*
+
+# Generated benchmark outputs
+results/
+
+# Large or regeneratable audio/data artifacts
+data/raw/
+data/filobass/
+data/neuralacid/
+data/line_in/
+data/line_in_degraded/
+data/line_in_degraded_manifests/
+data/instrument_noise_degraded/
+data/instrument_noise_degraded_manifests/
+data/fast_note_stress/audio/
+
+# Audio/archive files that may appear elsewhere
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aif
+*.aiff
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

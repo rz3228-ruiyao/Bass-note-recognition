@@ -1,0 +1,28 @@
+[project]
+name = "bass-pitch-recog"
+version = "0.1.0"
+description = "Benchmark bass pitch-class recognition algorithms on annotated bass audio."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+audio = ["miniaudio>=1.70"]
+midi = ["mido>=1.3"]
+librosa = ["librosa>=0.10"]
+aubio = ["aubio>=0.4.9"]
+crepe = ["numpy==1.23.5", "crepe==0.0.16", "tensorflow==2.10.1"]
+basic_pitch = ["numpy==1.23.5", "basic-pitch==0.4.0"]
+swift_f0 = ["swift-f0==0.1.2"]
+pesto = ["pesto-pitch==2.0.1", "torch>=2.0.1", "torchaudio>=2.0.2"]
+ml = ["numpy==1.23.5", "crepe==0.0.16", "tensorflow==2.10.1", "basic-pitch==0.4.0", "swift-f0==0.1.2", "pesto-pitch==2.0.1"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
