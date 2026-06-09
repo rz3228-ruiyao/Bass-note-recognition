@@ -15,11 +15,28 @@ env/
 # Local secrets/config
 .env
 .env.*
+docs/USER_REQUIREMENTS.md
+/.codex_tmp/
 
 # Generated benchmark outputs
 results/
+reports/
+_artifact_archive/
+external/
+
+# Generated ML/model artifacts
+models/
+*.joblib
+
+# Generated DAW project artifacts
+*.rpp
+*.rpp-bak
+data/**/reaper_build.log
+data/**/reaper_jobs*.tsv
+data/**/reaper_projects/
 
 # Large or regeneratable audio/data artifacts
+data/
 data/raw/
 data/filobass/
 data/neuralacid/
